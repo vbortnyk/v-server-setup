@@ -22,7 +22,7 @@ $ ssh-keygen -t ed25519
 
 ### 2. Login using your login credentials:
 ```bash
-$ sssh <user>@<your_ip>
+$ ssh <user>@<your_ip>
 ```
     
 ### 3. Establish ssh Connection:
